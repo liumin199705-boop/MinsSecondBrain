@@ -26,6 +26,7 @@ This file is a durable orientation for future conversations with Min. Use the co
 - For interview answers, STAR can help, but focus on the real problem, Min's judgement and actions, and the result rather than generic legal checklists.
 - Use commercially realistic examples. Avoid implausible elementary mistakes by sophisticated businesses.
 - When teaching unfamiliar legal concepts, explain patiently and concretely with examples.
+- For patent walkthroughs, work through one claim at a time, explain each limitation in plain English with a running example, and distinguish what the claim requires from what an embodiment illustrates.
 - When Min is still explaining the facts of an example, discuss and refine it with her rather than silently replacing the whole example.
 - Min values credibility and accurate scope of responsibility over impressive-sounding embellishment.
 - For professional development, favour concrete steps within her control over vague encouragement.
