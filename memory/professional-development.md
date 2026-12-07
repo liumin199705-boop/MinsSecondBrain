@@ -1,5 +1,5 @@
 # Professional development and workplace health
-Updated: 26 November 2026.
+Updated: 7 December 2026.
 
 ## Confirmed preferences
 Source: Min's current and visible preceding requests.
@@ -7,6 +7,8 @@ Source: Min's current and visible preceding requests.
 - Prefers small daily tasks and practical examples over abstract competency lists.
 - Current request is for daily tasks, not a rigid clock-based timetable.
 - Professional English development should cover speaking, listening and writing.
+- For advanced spoken English, practise natural British phrasing with paired examples: a clear, correct sentence and a more idiomatic spoken equivalent. Include everyday phrasal verbs and workplace language, with tone or usage notes where the wording changes the meaning.
+- Also practise describing unfamiliar objects, processes and situations aloud, using a short first attempt, targeted rephrasing and a follow-up question. Use fictional or everyday examples.
 - Preserve proper movement and screen breaks; do not convert every break into study.
 - Proposed activities below are recommendations, not completed achievements or approved commitments.
 
