@@ -30,6 +30,7 @@ This file is a durable orientation for future conversations with Min. Use the co
 - When Min is still explaining the facts of an example, discuss and refine it with her rather than silently replacing the whole example.
 - Min values credibility and accurate scope of responsibility over impressive-sounding embellishment.
 - For professional development, favour concrete steps within her control over vague encouragement.
+- Build professional development plans backwards from target-role capabilities. Measure progress through skills, knowledge and practice within her control, including professional English and meeting leadership. Treat assigned work as optional evidence and suggest occasional targeted requests for exposure.
 - When Min corrects a stable preference or durable fact, treat the correction as the new working position and update durable reference material where appropriate.
 
 ## Accuracy protocol
