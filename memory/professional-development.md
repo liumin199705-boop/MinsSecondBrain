@@ -9,6 +9,7 @@ Source: Min's current and visible preceding requests.
 - Professional English development should cover speaking, listening and writing.
 - For advanced spoken English, practise natural British phrasing with paired examples: a clear, correct sentence and a more idiomatic spoken equivalent. Include everyday phrasal verbs and workplace language, with tone or usage notes where the wording changes the meaning.
 - Also practise describing unfamiliar objects, processes and situations aloud, using a short first attempt, targeted rephrasing and a follow-up question. Use fictional or everyday examples.
+- For the spoken English series, practise on all five workdays. Keep each session in a dated Google Doc titled “Day N - D Month YYYY”, with paired examples, a short description drill and a speaking prompt.
 - Preserve proper movement and screen breaks; do not convert every break into study.
 - Proposed activities below are recommendations, not completed achievements or approved commitments.
 
