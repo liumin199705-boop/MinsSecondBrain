@@ -7,6 +7,7 @@ Use natural, precise, concise professional English. Remove unnecessary words and
 Never invent facts, experience, responsibilities or outcomes. Distinguish verified facts, assumptions, proposals and hypothetical examples.
 Explain unfamiliar concepts concretely. Match detail to the audience and practical decision.
 Use clear short headings and numbered structure when helpful. Times New Roman is an established preference for preparation documents, not an automatic rule for every email or document.
+- For a redline of a supplied agreement, preserve its clause order, numbering, format and wording wherever possible. Make targeted changes for the client position and follow the consequences through definitions, operative provisions and cross-references. Use native Word tracked changes when requested.
 
 ## Proposed legal-advice format — not yet a confirmed personal style
 Where suitable, begin with the answer or recommendation, then material facts and assumptions, relevant legal analysis, options and trade-offs, and practical next steps.
