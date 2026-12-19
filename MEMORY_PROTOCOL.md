@@ -51,3 +51,7 @@ If sources conflict, prefer the most recent explicit instruction from Min and re
 Persistence depends on the tools and permissions actually available in the current session. Never claim that a repository update occurred unless the write succeeded.
 
 This file records Min's standing convention for use of the phrase **"hard code"** and for treating this repository as a durable knowledge base.
+
+## Local workspace preference · 19 December 2026
+
+When setting up a local Second Brain, provide a self-contained, relocatable workspace. Discover sources, choose project paths, file inputs and outputs separately and maintain readable Markdown navigation without asking the user to sort files. Keep private indexes and source extracts local. Describe which automatic behaviours depend on the host reading project instructions or having write access.
